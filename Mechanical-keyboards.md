@@ -2,6 +2,7 @@
 A word of warning: The ownership and use of mechanical keyboards can be addictive!! It starts harmless with one single keyboard, but before you know it, you own several mech. keyboards, you'll start modding them with different key caps, debate the merits of Dvorak vs. Coleman vs. QWERTY and get curious about exotic layouts like [Infinity 60%](http://www.massdrop.com/buy/infinity-keyboard-kit?mode=guest_open), [ErgoDox](http://www.massdrop.com/buy/infinity-ergodox?mode=guest_open), [Kinesis](http://www.kinesis-ergo.com/shop/freestyle2-blue-pc/), [OrthoLinear, e.g. Planck](http://ortholinearkeyboards.com/complete-keyboards/complete-planck), etc. You have been warned :-) !  
 
 ## Why mechanical keyboards?
+There's a small but active and vocal internet community of keyboard aficionados who can give you a better idea:
 * [keychatter](https://www.keychatter.com/mechanical-vs-non-mechanical/)
 * [deskthority](http://deskthority.net/wiki/(Mechanical)_keyboards:_getting_started)
 * [geekhack.org](http://wiki.geekhack.org/index.php?title=Introduction)
@@ -26,3 +27,34 @@ More details in keyboard aficionado web sites:
 * ****60% keyboards****: minimalistic, only has the 4 rows for the alphanumerics, no function keys nor any separate cursor keys
 
 ## Key caps
+With all the individuality and modding, it's no surprise that many keyboard addicts eventually also collect key cap sets and rotate them through their different keyboards. One limit is imposed that each of the different key switch manufacturers unfortunately also has their own and incompatible stems.
+
+Key cap sets for CherryMX are the easiest to come by; getting key sets for Alps or Topre switches is much harder. Most key sets are offered in form of group buys, either on the keyboard fora or some of the commercial group buy sites:
+* [SignaturePlastics](http://www.pimpmykeyboard.com/group-buys/), a local (for PacNW) manufacturer
+* [massdrop.com](https://www.massdrop.com/how-it-works)
+* [geekhack group buy tracker](https://geekhack.org/index.php?topic=57761.0)
+
+## Where to buy mechanical keyboards?
+* http://matias.ca/products/
+* http://mechanicalkeyboards.com/
+* http://wasdkeyboards.com/
+* http://elitekeyboards.com/
+* http://maxkeyboard.com/
+* http://massdrop.com/
+* http://amazon.com/
+* http://techkeys.us/collections/pbt
+* http://daskeyboard.com
+
+Other lists of source:
+* https://www.keychatter.com/where-to-buy/
+
+More exotic keyboards:
+* http://ortholinearkeyboards.com/
+* http://atreus.technomancy.us
+* http://www.humblehacker.com/keyboard/
+* http://www.guru-board.com/english/layout_en
+* https://www.crowdsupply.com/multiplxd/axios-keyboard
+* http://shop.keyboard.io
+* http://ergodox.org
+* https://ultimatehackingkeyboard.com
+* http://www.originativeco.com
